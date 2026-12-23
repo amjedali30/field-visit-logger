@@ -10,6 +10,10 @@ With Flutter installed and an Android or iOS device or simulator ready, run this
 flutter run
 ```
 
+## Demo Video
+
+[Watch the app demonstration](https://drive.google.com/file/d/1SKq7zmzEW43ammKC00FDIgk1z4yc-jCn/view?usp=sharing)
+
 ## Setup and device selection
 
 Use Flutter stable with Dart 3.10.8 or a compatible newer Dart 3 release. Install the Android SDK and a compatible JDK for Android, or Xcode and CocoaPods on macOS for iOS. Start an emulator or simulator, or connect a device. Physical iOS devices require signing.
